@@ -1,0 +1,87 @@
+{"variables":[
+  {
+    "var_uuid": "uuid",
+    "var_type": "name",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "born_city",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "sex",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "age",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "known_languages",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "music_genres",
+    "var_default_value": "some default string"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "string",
+    "var_default_value": "str"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "time",
+    "var_default_value": "00:00"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "hours",
+    "var_default_value": "00"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "minutes",
+    "var_default_value": "00"
+  },
+    {
+    "var_uuid": "uuid",
+    "var_type": "week_day",
+    "var_default_value": "mon"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "month",
+    "var_default_value": "jan"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "season",
+    "var_default_value": "winter"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "day_time",
+    "var_default_value": "morning"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "weather_type",
+    "var_default_value": "snowy"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "atmosphere_pressure_type",
+    "var_default_value": "low"
+  },
+  {
+    "var_uuid": "uuid",
+    "var_type": "weather_temperature_type",
+    "var_default_value": "cold"
+  }
+]}

@@ -1,0 +1,192 @@
+{"triggers":[
+  {
+    "trigger_name" : "isWeatherType",
+    "trigger_data" : "weather_type",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isAtmospherePressureType",
+    "trigger_data" : "atmosphere_pressure_type",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTemperatureType",
+    "trigger_data" : "temperature_type",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTemperatureHigher",
+    "trigger_data" : "temperature",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTemperatureLower",
+    "trigger_data" : "temperature",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHumidityHigher",
+    "trigger_data" : "humidity",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHumidityLower",
+    "trigger_data" : "humidity",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isAtmospherePressureHigher",
+    "trigger_data" : "atmosphere_pressure",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isAtmospherePressureLower",
+    "trigger_data" : "atmosphere_pressure",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTime",
+    "trigger_data" : "time",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTimeHigher",
+    "trigger_data" : "time",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isTimeLower",
+    "trigger_data" : "time",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesAndHoursSame",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesAndHoursMirrored",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesAndHoursSumSame",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHour",
+    "trigger_data" : "hour",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHourHigher",
+    "trigger_data" : "hour",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHourLower",
+    "trigger_data" : "hour",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHourEven",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHourOdd",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutes",
+    "trigger_data" : "minutes",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesHigher",
+    "trigger_data" : "minutes",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesLower",
+    "trigger_data" : "minutes",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesEven",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMinutesOdd",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isHoliday",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isWeekday",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isWorkday",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isDayTime",
+    "trigger_data" : "day_time",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isSeason",
+    "trigger_data" : "seasons",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isMonth",
+    "trigger_data" : "months",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isDollarRaised",
+    "trigger_data" : "date_type",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isDollarDropped",
+    "trigger_data" : "date_type",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isInLocation",
+    "trigger_data" : "location",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isInCity",
+    "trigger_data" : "city",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "isInCountry",
+    "trigger_data" : "country",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "alwaysTrue",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  },
+  {
+    "trigger_name" : "alwaysFalse",
+    "trigger_data" : "undefined",
+    "ref_uuid" : "undefined"
+  }
+]}

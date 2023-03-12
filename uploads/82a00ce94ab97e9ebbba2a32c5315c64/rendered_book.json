@@ -1,0 +1,121 @@
+{
+    "variables": [
+        {
+            "var_uuid": "094712b9-43b1-4126-954d-e911b8558b32",
+            "var_type": "name",
+            "var_default_value": "Armen"
+        },
+        {
+            "var_uuid": "25f22fa1-2586-44db-96fe-b60c0db7c71e",
+            "var_type": "name",
+            "var_default_value": "Armen"
+        },
+        {
+            "var_uuid": "8b10b323-472e-43e1-a999-efd804bc9b2e",
+            "var_type": "age",
+            "var_default_value": "21"
+        },
+        {
+            "var_uuid": "5603132e-4c89-4e7a-8718-beb51650be2b",
+            "var_type": "sex",
+            "var_default_value": "Male"
+        },
+        {
+            "var_uuid": "98133288-a769-45e9-870f-80738501576c",
+            "var_type": "born_city",
+            "var_default_value": "Yerevan"
+        },
+        {
+            "var_uuid": "a407bd5d-8e69-41e9-ae93-a2ea6d965b19",
+            "var_type": "known_languages",
+            "var_default_value": "ARM,ENG,RUS"
+        },
+        {
+            "var_uuid": "68b609eb-cdd6-491a-99a5-e285bcaf61bf",
+            "var_type": "music_genres",
+            "var_default_value": "Trendy"
+        },
+        {
+            "var_uuid": "11b8842a-d2ec-4189-ad47-e85d36e34342",
+            "var_type": "time",
+            "var_default_value": "00:00"
+        },
+        {
+            "var_uuid": "c2be44ef-5f88-4081-8931-e450145794cc",
+            "var_type": "hours",
+            "var_default_value": "00"
+        },
+        {
+            "var_uuid": "126b87a7-dd71-4769-817a-04c0d22b8308",
+            "var_type": "minutes",
+            "var_default_value": "00"
+        },
+        {
+            "var_uuid": "741d6c0f-6597-4235-8919-38be21c61b97",
+            "var_type": "week_day",
+            "var_default_value": "mon"
+        },
+        {
+            "var_uuid": "59fa7e71-b17e-4c35-b471-364cadbe2553",
+            "var_type": "month",
+            "var_default_value": "jan"
+        },
+        {
+            "var_uuid": "d975a21e-7433-4b14-9600-045b2a90c3d6",
+            "var_type": "season",
+            "var_default_value": "winter"
+        },
+        {
+            "var_uuid": "8d313556-a2c5-4df0-8215-c8c80628b968",
+            "var_type": "day_time",
+            "var_default_value": "morning"
+        },
+        {
+            "var_uuid": "38bdcef7-8fa2-407c-8e96-62aaa9d818d1",
+            "var_type": "weather_type",
+            "var_default_value": "snowy"
+        },
+        {
+            "var_uuid": "0ca618be-e73c-473a-8d37-f1f67fdefe80",
+            "var_type": "atmosphere_pressure_type",
+            "var_default_value": "low"
+        },
+        {
+            "var_uuid": "58d7c75a-78eb-46d3-9f44-7457d47b8514",
+            "var_type": "weather_temperature_type",
+            "var_default_value": "cold"
+        }
+    ],
+    "nodes": [
+        {
+            "node_uuid": "0",
+            "node_content": "\nHello, $$$094712b9-43b1-4126-954d-e911b8558b32$$$, Nice to meet you\n\nChecking Variables\n\nChecking current settings\n\nName    - $$$25f22fa1-2586-44db-96fe-b60c0db7c71e$$$\nAge     - $$$8b10b323-472e-43e1-a999-efd804bc9b2e$$$\nSex     - $$$5603132e-4c89-4e7a-8718-beb51650be2b$$$\nCity    - $$$98133288-a769-45e9-870f-80738501576c$$$\nLang.   - $$$a407bd5d-8e69-41e9-ae93-a2ea6d965b19$$$\nMusic   - $$$68b609eb-cdd6-491a-99a5-e285bcaf61bf$$$\n\nChecking dynamic variables\n\nTime      -   $$$11b8842a-d2ec-4189-ad47-e85d36e34342$$$\nHours   -   $$$c2be44ef-5f88-4081-8931-e450145794cc$$$\nMinutes -   $$$126b87a7-dd71-4769-817a-04c0d22b8308$$$\nWeek day    -   $$$741d6c0f-6597-4235-8919-38be21c61b97$$$\nMonth    -   $$$59fa7e71-b17e-4c35-b471-364cadbe2553$$$\nSeason    -   $$$d975a21e-7433-4b14-9600-045b2a90c3d6$$$\nDay time    -   $$$8d313556-a2c5-4df0-8215-c8c80628b968$$$\nWeather type    -   $$$38bdcef7-8fa2-407c-8e96-62aaa9d818d1$$$\nAP type    -   $$$0ca618be-e73c-473a-8d37-f1f67fdefe80$$$\nTemp. type    -   $$$58d7c75a-78eb-46d3-9f44-7457d47b8514$$$\n",
+            "node_next_uuid": "1"
+        },
+        {
+            "node_uuid": "2",
+            "node_content": "\nCongratulations, you have passed it, you can relax now.\n",
+            "node_next_uuid": "undefined"
+        },
+        {
+            "node_uuid": "3",
+            "node_content": "\nSorry, you must go work.\n",
+            "node_next_uuid": "undefined"
+        },
+        {
+            "node_uuid": "1",
+            "node_triggers": [
+                {
+                    "trigger_name": "isWorkDay",
+                    "trigger_data": "[]",
+                    "ref_uuid": "2"
+                },
+                {
+                    "trigger_name": "isHoliday",
+                    "trigger_data": "[]",
+                    "ref_uuid": "2"
+                }
+            ]
+        }
+    ]
+}
